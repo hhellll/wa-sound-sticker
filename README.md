@@ -12,7 +12,7 @@ This started as a bar bet. The conventional wisdom in bot communities was that s
 
 ```bash
 npm install wa-sound-sticker   # library
-git clone <this repo>          # CLI: see below
+git clone https://github.com/hhellll/wa-sound-sticker.git   # CLI: see below
 ```
 
 The CLI additionally needs `ffmpeg` on your PATH.
